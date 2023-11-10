@@ -1,1 +1,1 @@
-Welcome to the composition-quantum-circuit wiki!
+Welcome to the <ins>Co</ins>mposition-Based <ins>Qu</ins>antum Circuit <ins>De</ins>signer (CoQuaDe)
