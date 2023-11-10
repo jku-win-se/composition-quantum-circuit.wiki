@@ -1,4 +1,4 @@
-- [Home](https://github.com/jku-win-se/composition-quantum-circuit/wiki)
+- [CoQuaDe Wiki Page](https://github.com/jku-win-se/composition-quantum-circuit/wiki)
 
 # CoQuaDe
 - [Environment](https://github.com/jku-win-se/composition-quantum-circuit/wiki/coquade-environment)
