@@ -15,4 +15,4 @@ We contribute with some quantum operations, in order to evaluate the usefulness 
 
 The below figure shows an excerpt of the implemented contract for the *GeneralLoop*. An excerpt of the loop operation contract may be seen in label 1 and the implemented general loop contract in label 2. The implementation of the contract is to give values to the attributes specified within the class *ConcreteLoopOperation* i.e., loopTargetQubits, loopControlQubits, fixedTargetQubits, fixedControlQubits and the _allows*_ parameters.
 
-[[/images/contribution-loop-operation.png|Excerpt of the implemented contract of the *GeneralLoop* contribution]]
+[[/images/contribution-loop-operation.png|Excerpt of the implemented contract of the _GeneralLoop_ contribution]]
