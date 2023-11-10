@@ -1,3 +1,3 @@
 Environment
 
-[[/images/coquade-eclipse-environment.pdf|CoQuaDe Environment within Eclipse]]
+[[/images/coquade-eclipse-environment.png|CoQuaDe Environment within Eclipse]]
