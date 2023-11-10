@@ -3,4 +3,4 @@
 # CoQuaDe
 - [Environment](https://github.com/jku-win-se/composition-quantum-circuit/wiki/coquade-environment)
 - [Extension Points](https://github.com/jku-win-se/composition-quantum-circuit/wiki/coQuaDe-extension-points)
-- [Code Generation](https://github.com/jku-win-se/composition-quantum-circuit/wiki/code-generation)
+- [Code Generation](https://github.com/jku-win-se/composition-quantum-circuit/wiki/coquade-code-generation)
